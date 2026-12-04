@@ -1,0 +1,26 @@
+{
+  "venue_code": "ALUC",
+  "company_code": "ALCC",
+  "region_code": "HYD",
+  "city_slug": "hyderabad",
+  "movies": [
+    {
+      "name": "Avengers: Doomsday",
+      "match": "avengers.*doomsday"
+    },
+    {
+      "name": "Dune: Part Three",
+      "match": "dune"
+    }
+  ],
+  "dolby_only": true,
+  "latest_show_time": "22:00",
+  "earliest_show_time": "00:00",
+  "min_date": "20261217",
+  "poll_seconds": 150,
+  "open_browser": true,
+  "fyi_non_dolby": true,
+  "pushover_user_key": "",
+  "pushover_app_token": "",
+  "imessage_to": []
+}
