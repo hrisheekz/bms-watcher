@@ -18,5 +18,23 @@
       "max_price": "450.00"
     }
   },
-  "Dune: Part Three": {}
+  "Dune: Part Three": {
+    "dolby_alerted": {
+      "title": "Dune: Part Three",
+      "variant": "Dune: Part Three (DOLBY CINEMA 2D) - English",
+      "event_code": "ET00526401",
+      "dimension": "DOLBY CINEMA 2D",
+      "language": "English",
+      "date": "20261218",
+      "time_code": "1255",
+      "time": "12:55 PM",
+      "screen": "SCREEN 1",
+      "attributes": "DOLBY CINEMA",
+      "avail": "2",
+      "session_id": "7995",
+      "cutoff": "202612181300",
+      "min_price": "295.00",
+      "max_price": "350.00"
+    }
+  }
 }
